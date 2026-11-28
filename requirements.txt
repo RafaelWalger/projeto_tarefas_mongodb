@@ -1,0 +1,3 @@
+pymongo>=4.0
+# usado apenas pelo script de migração (src/create_collections_and_data.py)
+oracledb>=2.0.0
