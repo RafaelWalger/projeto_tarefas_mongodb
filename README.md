@@ -26,7 +26,7 @@ cada coleção (`count_documents`) e os integrantes do grupo.
 
 ## Vídeo demonstrativo
 
-Link do vídeo (YouTube): 
+Link do vídeo (YouTube): https://youtu.be/lUZmYVI6ZZc
 
 ## Modelo de dados
 
